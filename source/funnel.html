@@ -1,0 +1,37 @@
+<div class="stk" id="sh-stk"><button type="button" data-join>Join now</button><a href="#contact">Get a demo</a><a class="stk-h" href="#" data-hugg aria-label="Ask Hugg, the SafeHugg guide"><span class="hg-m" aria-hidden="true"><i></i><i></i></span><b>Ask</b></a></div>
+<div class="jm" id="sh-jm" role="dialog" aria-modal="true" aria-labelledby="jm-h" hidden><div class="jm-c">
+<button type="button" class="jm-x" aria-label="Close">&times;</button>
+<div class="jm-p" aria-hidden="true"><i class="on"></i><i></i></div>
+<div data-s="1" class="on"><h2 id="jm-h">Choose your plan.</h2><p class="sub">One subscription covers health, mental wellness and safety.</p>
+<div class="jm-o"><label><input type="radio" name="jm-plan" value="Individual / Family Plan" checked><span><span style="display:block;padding:0;border:0;transform:none;background:none"><b>Individual or family</b><small>24/7 doctors and counselors, prescriptions and Safe 360</small></span><em id="jm-pr1">$39.95 / month</em></span></label>
+<label><input type="radio" name="jm-plan" value="Business Plan"><span><span style="display:block;padding:0;border:0;transform:none;background:none"><b>Business</b><small>For teams and organizations. We will set it up with you</small></span><em>Get a demo</em></span></label></div>
+<button type="button" class="jm-go" data-next>Continue</button></div>
+<div data-s="2"><h2>You are one step away.</h2><p class="sub">Check your plan, then finish on SafeHugg's secure sign-up.</p>
+<div class="jm-sum"><div><span>Plan</span><b id="jm-sp">Individual / Family Plan</b></div><div><span>Price</span><b id="jm-pr2">$39.95 / month</b></div></div>
+<a class="jm-go" id="jm-pay" href="https://www.safehugg.com/signup">Continue to secure sign-up</a><button type="button" class="jm-b" data-back>Back</button>
+<p class="fine" id="jm-note" role="status">You will verify your mobile number there, then download the app. Covers up to five family members.</p></div>
+</div></div>
+<script>
+(function(){
+var jm=document.getElementById("sh-jm"),stk=document.getElementById("sh-stk");if(!jm)return;
+var steps=jm.querySelectorAll("[data-s]"),dots=jm.querySelectorAll(".jm-p i"),cur=1,last=null;
+function plan(){var r=jm.querySelector('input[name="jm-plan"]:checked');return r?r.value:"Individual / Family Plan";}
+function show(n){cur=n;steps.forEach(function(s){s.classList.toggle("on",+s.getAttribute("data-s")===n);});dots.forEach(function(d,k){d.classList.toggle("on",k<n);});
+ if(n===2){document.getElementById("jm-sp").textContent=plan();}
+ var f=jm.querySelector("[data-s].on input,[data-s].on button");if(f)try{f.focus();}catch(_){}}
+function open(){last=document.activeElement;jm.hidden=false;jm.classList.add("open");document.documentElement.style.overflow="hidden";show(1);}
+function close(){jm.classList.remove("open");jm.hidden=true;document.documentElement.style.overflow="";if(last)try{last.focus();}catch(_){}}
+window.shJoin=open;
+jm.querySelector(".jm-x").addEventListener("click",close);
+jm.addEventListener("click",function(e){if(e.target===jm)close();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&jm.classList.contains("open"))close();});
+jm.querySelectorAll("[data-next]").forEach(function(b){b.addEventListener("click",function(){
+ if(cur===1&&plan()==="Business Plan"){close();location.hash="#contact";return;}
+ show(Math.min(2,cur+1));});});
+jm.querySelectorAll("[data-back]").forEach(function(b){b.addEventListener("click",function(){show(Math.max(1,cur-1));});});
+document.getElementById("jm-pay").addEventListener("click",function(){document.getElementById("jm-note").textContent="Opening SafeHugg's secure sign-up.";});
+document.querySelectorAll("[data-join]").forEach(function(b){b.addEventListener("click",open);});
+function upd(){var h=(location.hash||"#home");stk.classList.toggle("show",window.scrollY>420&&h!=="#contact");}
+window.addEventListener("scroll",upd,{passive:true});window.addEventListener("hashchange",upd);upd();
+})();
+</script>

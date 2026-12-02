@@ -1,0 +1,2 @@
+/* footer FAQ link: open the home page and scroll to the questions */
+document.addEventListener("click",function(e){var a=e.target.closest("a[data-faq]");if(!a)return;e.preventDefault();if(location.hash!=="#home"&&location.hash!=="")location.hash="#home";setTimeout(function(){var f=document.querySelector('[data-view="home"] .faq');if(f)f.scrollIntoView({behavior:"smooth",block:"start"});},350);});
