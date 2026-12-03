@@ -2170,3 +2170,7 @@ footer.ft .ft-word.ft-word{display:block!important;background:none!important;-we
 
 /* cover on short phones: drop the two small proof lines so the scene graphic has room above the headline */
 @media (max-width:600px) and (max-height:740px){.hero2 .hero-txt .proof,.hero2 .hero-txt .tnow{display:none!important}}
+
+/* Telehealth cover on phones and tablets: let the section grow so the round photo is never cut off */
+@media (max-width:1100px){[data-view="telehealth"] section.pg{height:auto!important;min-height:min(740px,calc(100svh - 104px))!important}
+[data-view="telehealth"] section.pg .pg-in{height:auto!important;min-height:inherit}}
