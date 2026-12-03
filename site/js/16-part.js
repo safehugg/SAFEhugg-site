@@ -1,5 +1,5 @@
 (function(){
-  var LIVE=['yourdomain.com','netlify.app'];   /* EDIT: the real site's domains */
+  var LIVE=['safehugg.com','netlify.app'];   /* EDIT: the real site's domains */
   if(window.name==='sitedev')return;
   if(LIVE.some(function(h){return location.hostname===h||location.hostname.slice(-h.length-1)==='.'+h}))return;
   var D={phone:['iPhone',390,664],se:['iPhone SE',375,553],max:['iPhone Pro Max',430,740],android:['Android',360,640],pixel:['Android large',412,760],ipad:['iPad',820,1106],ipadl:['iPad landscape',1180,746],laptop:['Laptop',1440,820],desk:['Desktop',1920,1000]},cur=null,wrap,fr;
