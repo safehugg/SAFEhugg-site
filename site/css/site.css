@@ -2167,3 +2167,6 @@ footer.ft .ft-word.ft-word{display:block!important;background:none!important;-we
 .tutv-b i{width:76px;height:76px;border-radius:50%;background:#fff;position:relative;display:block}
 .tutv-b i:after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid #2F7CF7;border-top:14px solid transparent;border-bottom:14px solid transparent}
 @media(max-width:820px){.tutv{grid-template-columns:minmax(0,1fr)}}
+
+/* cover on short phones: drop the two small proof lines so the scene graphic has room above the headline */
+@media (max-width:600px) and (max-height:740px){.hero2 .hero-txt .proof,.hero2 .hero-txt .tnow{display:none!important}}
