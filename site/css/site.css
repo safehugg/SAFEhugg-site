@@ -2185,3 +2185,36 @@ footer.ft .ft-word.ft-word{display:block!important;background:none!important;-we
 .lgl a{color:#1D5FD6;text-decoration:underline}
 .lgl .lgl-back{display:inline-flex;align-items:center;min-height:44px;font:600 14px Inter,sans-serif;text-decoration:none}
 @media(min-width:900px){.lgl{padding-top:64px}.lgl p{font-size:17px}}
+
+/* page covers: keep the words anchored to the bottom of the cover again (they had jumped to the top, over the graphics) */
+.pg .pg-in{position:absolute}
+@media (max-width:1100px){[data-view="telehealth"] section.pg .pg-in{position:relative}}
+
+/* tutorials: a card that opens the YouTube playlist */
+a.tutv-a{display:block;text-decoration:none;color:#fff;transition:transform .25s ease,box-shadow .25s ease}
+a.tutv-a:hover{transform:translateY(-3px);box-shadow:0 24px 50px -24px rgba(16,24,32,.5)}
+.tutv-l{position:absolute;inset:0;color:#fff;font:700 18px Inter,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.tutv-l i{width:76px;height:76px;border-radius:50%;background:#fff;position:relative;display:block}
+.tutv-l i:after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid #2F7CF7;border-top:14px solid transparent;border-bottom:14px solid transparent}
+
+/* Telehealth cover photo: ring, "Doctor online" chip and 24/7 badge */
+.pg-pw{position:absolute;right:clamp(24px,7vw,120px);top:50%;transform:translateY(-46%);width:clamp(280px,30vw,440px);aspect-ratio:1;z-index:1}
+.pg-pw .pg-ph{position:absolute!important;inset:0!important;transform:none!important;width:100%!important;height:100%!important;margin:0!important}
+.pg-pw:before{content:"";position:absolute;inset:-16px;border-radius:50%;border:2px dashed rgba(255,143,28,.75)}
+.pg-k1{position:absolute;left:-4%;top:10%;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#fff;color:#101820;font:600 13px/1 Inter,sans-serif;box-shadow:0 10px 24px rgba(16,24,32,.25);white-space:nowrap}
+.pg-k1 i{width:8px;height:8px;border-radius:50%;background:#22C55E;display:block}
+.pg-k2{position:absolute;right:0;bottom:8%;z-index:2;width:66px;height:66px;border-radius:50%;background:#FF8F1C;color:#fff;font:800 16px/1 Inter,sans-serif;display:flex;align-items:center;justify-content:center;border:4px solid #fff;box-shadow:0 10px 24px rgba(16,24,32,.25);box-sizing:border-box}
+@media (max-width:1100px){.pg-pw{position:relative;right:auto;top:auto;transform:none;flex:0 0 auto;width:min(68vw,290px);margin:40px auto 52px}}
+
+/* home cover on desktop: larger people graphic and logo, centred in the right half */
+@media (min-width:1101px){
+.hero2 .s3 .tg{left:73%!important;top:58%!important;width:min(44vw,76vh,660px)!important;transform:translate(-50%,-50%)!important}
+.hero2 .s5 .endc{transform:translate(23vw,-6%)!important}
+.hero2 .s5 .endc svg{width:min(26vw,42vh,380px)!important}
+.hero2 .s5 .endc p{font-size:clamp(52px,6vw,96px)!important}
+}
+/* home cover on short desktop screens: shrink the big word so it never runs into the headline */
+@media (min-width:1101px){
+.hero2 .wd b{font-size:max(48px,min(10.5vw,160px,calc((93svh - var(--barh,0px) - var(--hh,61px) - 505px)/1.12)))!important}
+.hero2 .s2 .wd b{font-size:max(44px,min(8.2vw,128px,calc((93svh - var(--barh,0px) - var(--hh,61px) - 505px)/1.12)))!important}
+}
