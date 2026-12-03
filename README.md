@@ -10,7 +10,7 @@ This repository holds the SAFEhugg marketing site. Netlify publishes the `site/`
 | `site/css/site.css` | All the styling |
 | `site/js/` | The scripts, loaded in number order. `14-sh-config.js` holds the settings (HubSpot form, member API address). `20-sh-auth.js` runs sign-up, log-in, payment and the account page |
 | `site/assets/` | Images, logos and the video |
-| `source/` | The original build files, kept for reference. Not published and not needed for edits |
+| `LAUNCH.md` | The checklist for the day safehugg.com moves to this site |
 | `netlify.toml` | Tells Netlify to publish `site/` |
 
 ## Making a change

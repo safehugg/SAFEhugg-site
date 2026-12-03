@@ -1,7 +1,8 @@
 # Notes for AI agents working on this repository
 
 - The published site is the `site/` folder. It is a single-page site: `site/index.html` contains every page as a `<div data-view="...">`, switched by the URL hash (`#telehealth`, `#safe-360`, `#login` and so on).
-- Do not edit or rebuild from `source/`. It is an archive of the generator that produced the first version. `site/` is now the source of truth.
+- `site/` is the source of truth. Edit its files directly; there is no build step.
+- This repository is public. Never add anything private to it: no keys, passwords, member data or internal notes.
 - Scripts in `site/js/` run in filename order and depend on that order. Do not rename, merge or reorder them without testing every page.
 - `site/css/site.css` is large and layered: later rules override earlier ones, often with `!important`. Add new rules at the end of the file.
 - Brand: blue `#2F7CF7`, orange `#FF8F1C`, black `#101820`, font Inter. Write the name as SAFEhugg and the product as SAFE360.
