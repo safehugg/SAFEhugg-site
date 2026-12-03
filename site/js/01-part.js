@@ -2,7 +2,7 @@
 try{history.scrollRestoration="manual";}catch(e){}
 window.addEventListener("load",function(){window.scrollTo(0,0);});
 if((location.hash||"#home")==="#home"&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))document.documentElement.style.setProperty("--phd","1.8s");
-var names=["home","telehealth","safe-360","managerhuggs","marketplace","blog","contact","partners","redesign","join","signup","login","account"];
+var names=["home","telehealth","safe-360","managerhuggs","marketplace","blog","contact","partners","redesign","join","signup","login","account","privacy","terms"];
 function show(){
 var h=(location.hash||"#home").slice(1); if(names.indexOf(h)<0) h="home";
 document.querySelectorAll("[data-view]").forEach(function(v){v.hidden=v.getAttribute("data-view")!==h;});

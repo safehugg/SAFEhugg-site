@@ -2174,3 +2174,14 @@ footer.ft .ft-word.ft-word{display:block!important;background:none!important;-we
 /* Telehealth cover on phones and tablets: let the section grow so the round photo is never cut off */
 @media (max-width:1100px){[data-view="telehealth"] section.pg{height:auto!important;min-height:min(740px,calc(100svh - 104px))!important}
 [data-view="telehealth"] section.pg .pg-in{height:auto!important;min-height:inherit}}
+
+/* Privacy Policy and Terms of Service pages */
+.lgl{max-width:760px;margin:0 auto;padding:40px 20px 72px;color:#101820;font:400 16px/1.65 Inter,sans-serif;overflow-wrap:anywhere}
+.lgl h1{font:800 clamp(32px,6vw,48px)/1.08 Inter,sans-serif;letter-spacing:-.02em;margin:14px 0 12px;color:#101820}
+.lgl .lgl-k{font:600 12px/1.5 Inter,sans-serif;letter-spacing:.12em;color:#55606E;margin:0 0 2px}
+.lgl .lgl-k+p:not(.lgl-k){margin-top:28px}
+.lgl h3{font:700 20px/1.3 Inter,sans-serif;letter-spacing:-.01em;margin:36px 0 10px;color:#101820}
+.lgl p{margin:0 0 16px;color:#101820;font-size:16px;line-height:1.65}
+.lgl a{color:#1D5FD6;text-decoration:underline}
+.lgl .lgl-back{display:inline-flex;align-items:center;min-height:44px;font:600 14px Inter,sans-serif;text-decoration:none}
+@media(min-width:900px){.lgl{padding-top:64px}.lgl p{font-size:17px}}
