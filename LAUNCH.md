@@ -1,5 +1,7 @@
 # Launch day checklist
 
+Status, December 4, 2026: the domain was switched and steps 1 to 4 below are done. The primary domain is `safehugg.com` (no www); `www.safehugg.com` redirects to it.
+
 Do these in order on the day safehugg.com moves to this site.
 
 1. In `site/index.html`, remove `<meta name="robots" content="noindex,nofollow">` so search engines can list the site.
