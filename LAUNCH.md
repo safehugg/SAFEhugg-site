@@ -1,6 +1,6 @@
 # Launch day checklist
 
-Status, December 4, 2026: the domain was switched and steps 1 to 4 below are done. The primary domain is `safehugg.com` (no www); `www.safehugg.com` redirects to it.
+Status, December 4, 2026: the domain was switched and steps 1 to 4 below are done. The primary domain must be `www.safehugg.com`, with `safehugg.com` redirecting to it. The old site permanently redirected `safehugg.com` to `www`, and browsers remember that, so making the bare domain primary causes a redirect loop for returning visitors.
 
 Do these in order on the day safehugg.com moves to this site.
 

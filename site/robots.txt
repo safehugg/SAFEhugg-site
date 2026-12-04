@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://safehugg.com/sitemap.xml
+Sitemap: https://www.safehugg.com/sitemap.xml
