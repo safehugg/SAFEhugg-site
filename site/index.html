@@ -7,8 +7,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="css/site.css">
+<style>/* opening animation: inline so it covers the page before anything else is drawn (same rules as css/site-2.css) */
+#sh-intro{position:fixed;inset:0;z-index:99990;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;animation:shOut .45s ease 1.65s forwards}
+#sh-intro svg{width:min(34vw,150px);height:auto;overflow:visible}
+#sh-intro .arm{fill:none;stroke-width:28;stroke-dasharray:90;stroke-dashoffset:90;animation:shDraw .7s cubic-bezier(.6,0,.2,1) .35s forwards}
+#sh-intro .dot{transform-box:fill-box;transform-origin:center;transform:translateY(-26px) scale(.2);opacity:0;animation:shDot .5s cubic-bezier(.3,1.5,.5,1) forwards}
+#sh-intro .dot.r{animation-delay:.12s}
+#sh-intro .g{transform-box:fill-box;transform-origin:center bottom;animation:shHug .45s ease .95s}
+#sh-intro .w{font:800 clamp(26px,6vw,40px)/1 Inter,system-ui,sans-serif;letter-spacing:-.01em;color:#101820;opacity:0;transform:translateY(8px);animation:shWord .45s ease 1s forwards}
+#sh-intro .w span{font-weight:400}
+@keyframes shDraw{to{stroke-dashoffset:0}}
+@keyframes shDot{to{transform:none;opacity:1}}
+@keyframes shHug{50%{transform:scale(.94,1.04)}}
+@keyframes shWord{to{opacity:1;transform:none}}
+@keyframes shOut{to{opacity:0;visibility:hidden}}
+</style>
 </head>
 <body>
+<script>/* opening animation starts here, before the page content, so the site never flashes first */
+(function(){try{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(_){}var h=(location.hash||'#home');if(h!=='#home')return;
+  var o=document.createElement('div');o.id='sh-intro';o.setAttribute('aria-hidden','true');
+  o.innerHTML='<svg viewBox="0 0 120 124"><g class="g"><circle class="dot" cx="22" cy="16" r="14" fill="#2F7CF7"/><circle class="dot r" cx="98" cy="16" r="14" fill="#FF8F1C"/><path class="arm" d="M22 44 V70 A38 38 0 0 0 60 108" stroke="#2F7CF7"/><path class="arm" d="M98 44 V70 A38 38 0 0 1 60 108" stroke="#FF8F1C"/></g></svg><div class="w">SAFE<span>HUGG</span></div>';
+  document.body.appendChild(o);
+  setTimeout(function(){if(o.parentNode)o.parentNode.removeChild(o);},2250);
+})();</script>
 <div style="background: #F5F7FA; color: #101820; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
 <header style="background: #FFFFFF; border-bottom: 1px solid #DDE2E8">
 <div style="max-width: 1200px; margin: 0 auto; padding-inline: clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 16px">
